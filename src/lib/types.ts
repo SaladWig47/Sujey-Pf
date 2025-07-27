@@ -23,3 +23,13 @@ export interface Skill {
   name: string;
   icon?: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>;
 }
+
+export interface Certification {
+    id: string;
+    name: string;
+    issuer: string;
+    date: string;
+    credentialId: string;
+    credentialUrl?: string;
+    skills?: string[];
+}
