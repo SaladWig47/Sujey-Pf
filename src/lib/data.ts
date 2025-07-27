@@ -125,6 +125,6 @@ export const initialCertifications: Certification[] = [
 
 export const socialLinks = [
     { name: 'GitHub', icon: Github, url: 'https://github.com' },
-    { name: 'LinkedIn', icon: Linkedin, url: 'https://linkedin.com' },
+    { name: 'LinkedIn', icon: Linkedin, url: 'https://www.linkedin.com/in/sujeyvigram/' },
     { name: 'Twitter', icon: Twitter, url: 'https://twitter.com' },
 ];
