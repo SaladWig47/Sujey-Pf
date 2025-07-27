@@ -11,7 +11,7 @@ export function Footer() {
           <Link href="/" className="flex items-center gap-2">
             <Logo className="h-8 w-8 text-primary" />
             <span className="font-headline text-2xl font-bold text-primary">
-              Reflect
+              Sujey Vigram
             </span>
           </Link>
           <div className="flex items-center gap-2">
@@ -25,7 +25,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-6 border-t pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Reflect. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Sujey Vigram. All rights reserved.</p>
         </div>
       </div>
     </footer>

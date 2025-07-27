@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Reflect - Your Personal Portfolio',
+  title: 'Sujey Vigram - Your Personal Portfolio',
   description: 'A dynamic and interactive portfolio to showcase your skills and projects.',
 };
 

@@ -45,7 +45,7 @@ export function Header() {
         <Link href="/" className="flex items-center gap-2">
           <Logo className="h-8 w-8 text-primary" />
           <span className="font-headline text-2xl font-bold text-primary">
-            Reflect
+            Sujey Vigram
           </span>
         </Link>
         <nav className="hidden items-center gap-2 md:flex">
