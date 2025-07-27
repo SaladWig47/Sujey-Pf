@@ -1,0 +1,25 @@
+import type { LucideProps } from 'lucide-react';
+import type { ForwardRefExoticComponent, RefAttributes } from 'react';
+
+export interface Project {
+  id: string;
+  title: string;
+  description: string;
+  imageUrl: string;
+  projectUrl?: string;
+  githubUrl?: string;
+  tags: string[];
+}
+
+export interface Experience {
+  id: string;
+  company: string;
+  role: string;
+  period: string;
+  description: string;
+}
+
+export interface Skill {
+  name: string;
+  icon?: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>;
+}
