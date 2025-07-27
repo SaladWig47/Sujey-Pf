@@ -53,9 +53,6 @@ export function Header() {
               <Link href={item.href}>{item.name}</Link>
             </Button>
           ))}
-          <Button asChild className="ml-4 bg-accent text-accent-foreground hover:bg-accent/90">
-             <Link href="#ai-analyzer">AI Analyzer</Link>
-          </Button>
         </nav>
         <div className="md:hidden">
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -72,9 +69,6 @@ export function Header() {
                                 <Link href={item.href}>{item.name}</Link>
                             </Button>
                         ))}
-                         <Button asChild className="mt-4 bg-accent text-accent-foreground hover:bg-accent/90" onClick={() => setIsMobileMenuOpen(false)}>
-                            <Link href="#ai-analyzer">AI Analyzer</Link>
-                        </Button>
                     </nav>
                 </div>
             </SheetContent>

@@ -12,7 +12,6 @@ import { ProjectsSection } from '@/components/sections/projects-section';
 import { ExperienceSection } from '@/components/sections/experience-section';
 import { SkillsSection } from '@/components/sections/skills-section';
 import { CertificationsSection } from '@/components/sections/certifications-section';
-import { AiAnalyzerSection } from '@/components/sections/ai-analyzer-section';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
@@ -48,8 +47,6 @@ export default function Home() {
           onUpdateProject={updateProject}
           onDeleteProject={deleteProject}
         />
-        <Separator className="my-16 md:my-24" />
-        <AiAnalyzerSection />
       </main>
       <Footer />
     </div>
