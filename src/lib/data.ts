@@ -71,6 +71,7 @@ export const initialCertifications: Certification[] = [
       issuer: 'IDP IELTS (MOD IELTS)',
       date: 'Issued Jun 2025 · Expires Jun 2027',
       credentialId: '25IA503474PANS003A',
+      credentialUrl: 'https://drive.google.com/file/d/1IiMdAuXkaKM_l4nPdybWdbMEZBV0SoY7/view?usp=sharing',
       skills: ['English as a Second Language (ESL)', 'Academic English'],
     },
     {
@@ -79,6 +80,7 @@ export const initialCertifications: Certification[] = [
       issuer: 'Coursera',
       date: 'Issued May 2025',
       credentialId: '8BU3VH9VCCQY',
+      credentialUrl: 'https://drive.google.com/file/d/1d4AhaVBhNDxP4aYK-kWHIB0yY_phmQfg/view?usp=drive_link',
       skills: ['Project Management', 'Strategic Thinking', 'Business Communications', 'Strategy and Operations', 'Organizational Culture', 'Career Development', 'Change Management', 'Organizational Development'],
     },
     {
@@ -87,6 +89,7 @@ export const initialCertifications: Certification[] = [
       issuer: 'NPTEL',
       date: 'Issued May 2025',
       credentialId: 'NPTEL25MG45S114280154804713925',
+      credentialUrl: 'https://drive.google.com/file/d/1hrHGM41uliWqwdldzLGaTa6ESEIRqolM/view?usp=drive_link',
       skills: ['Marketing Analytics'],
     },
     {
@@ -95,6 +98,7 @@ export const initialCertifications: Certification[] = [
         issuer: 'Forage',
         date: 'Issued Jan 2025',
         credentialId: '7XTwLTfNY5bt2mpyz',
+        credentialUrl: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/T6kdcdKSTfg2aotxT/tHFz7Bfjmh35DXQv6_T6kdcdKSTfg2aotxT_cWvFkCvajJL6uB6Lq_1737992358331_completion_certificate.pdf',
         skills: ['Project Management'],
     },
     {
@@ -103,6 +107,7 @@ export const initialCertifications: Certification[] = [
         issuer: 'NPTEL',
         date: 'Issued Apr 2024',
         credentialId: 'NPTEL24CS17S352903389',
+        credentialUrl: 'https://drive.google.com/file/d/1a-g_lOfaI3PN3FxOVZy25ZO5q9oteb1E/view?usp=drive_link',
         skills: ['Cloud Computing'],
     },
     {
@@ -111,6 +116,7 @@ export const initialCertifications: Certification[] = [
         issuer: 'Coursera',
         date: 'Issued Dec 2023',
         credentialId: 'GR8FHK346769',
+        credentialUrl: 'https://drive.google.com/file/d/1cjlME4JYP4cpze5v1z-osEncJ9aJnWtf/view?usp=drive_link',
         skills: ['Computer Networking'],
     },
     {
@@ -119,6 +125,7 @@ export const initialCertifications: Certification[] = [
         issuer: 'Vityarthi',
         date: 'Issued May 2023',
         credentialId: '100305034306126809',
+        credentialUrl: 'https://drive.google.com/file/d/162pH4iWUR0w4AB-Bm-fD7ecMF6QD0vjJ/view?usp=drive_link',
         skills: ['Python'],
     },
 ]
