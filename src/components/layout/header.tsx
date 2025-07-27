@@ -20,6 +20,7 @@ const navItems = [
   { name: 'Certifications', href: '#certifications' },
   { name: 'Languages', href: '#languages' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Contact', href: '#contact' },
 ];
 
 export function Header() {
