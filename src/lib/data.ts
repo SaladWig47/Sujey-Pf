@@ -38,6 +38,7 @@ export const initialExperience: Experience[] = [
     role: 'Hostel Mess Committee Member',
     period: 'Jan 2025 - Present',
     description: 'Responsible for ensuring the quality of food and hygiene in the hostel mess, addressing student concerns, and coordinating with vendors.',
+    type: 'volunteer',
   },
   {
     id: '2',
@@ -45,6 +46,7 @@ export const initialExperience: Experience[] = [
     role: 'Frontend Web Developer',
     period: 'Nov 2024 - Dec 2024',
     description: 'Accomplished 3 frontend web-related tasks within a 2-month internship, utilizing HTML5, CSS, and other modern web technologies.',
+    type: 'professional',
   },
   {
     id: '3',
@@ -52,6 +54,7 @@ export const initialExperience: Experience[] = [
     role: 'Hostel Discipline Committee Member',
     period: 'Jan 2024 - May 2024',
     description: 'Maintained discipline within the hostel, resolved conflicts between students, and ensured adherence to hostel regulations.',
+    type: 'volunteer',
   }
 ];
 

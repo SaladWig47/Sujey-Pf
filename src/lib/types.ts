@@ -17,6 +17,7 @@ export interface Experience {
   role: string;
   period: string;
   description: string;
+  type: 'professional' | 'volunteer';
 }
 
 export interface Skill {
