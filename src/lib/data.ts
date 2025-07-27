@@ -69,7 +69,7 @@ export const initialCertifications: Certification[] = [
       id: '1',
       name: 'IELTS Academic',
       issuer: 'IDP IELTS (MOD IELTS)',
-      date: 'Issued Jun 2025',
+      date: 'Issued Jun 2025 · Expires Jun 2027',
       credentialId: '25IA503474PANS003A',
       skills: ['English as a Second Language (ESL)', 'Academic English'],
     },
