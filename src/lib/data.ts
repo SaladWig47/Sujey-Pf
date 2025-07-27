@@ -34,24 +34,24 @@ export const initialProjects: Project[] = [
 export const initialExperience: Experience[] = [
   {
     id: '1',
-    company: 'Tech Solutions Inc.',
-    role: 'Senior Frontend Developer',
-    period: '2020 - Present',
-    description: 'Leading the development of user-facing features for our flagship product. Mentoring junior developers and improving code quality standards across the team.',
+    company: 'VIT Bhopal University',
+    role: 'Hostel Mess Committee Member',
+    period: 'Jan 2025 - Present',
+    description: 'Responsible for ensuring the quality of food and hygiene in the hostel mess, addressing student concerns, and coordinating with vendors.',
   },
   {
     id: '2',
-    company: 'Web Wizards LLC',
-    role: 'Frontend Developer',
-    period: '2018 - 2020',
-    description: 'Developed and maintained responsive websites for various clients. Collaborated with designers and backend developers to implement pixel-perfect, high-performance UIs.',
+    company: 'Skill Savvy Intern',
+    role: 'Frontend Web Developer',
+    period: 'Nov 2024 - Dec 2024',
+    description: 'Accomplished 3 frontend web-related tasks within a 2-month internship, utilizing HTML5, CSS, and other modern web technologies.',
   },
   {
     id: '3',
-    company: 'Creative Designs Co.',
-    role: 'Junior Web Developer',
-    period: '2016 - 2018',
-    description: 'Assisted in building and testing websites. Gained foundational experience in HTML, CSS, JavaScript, and working in an agile environment.',
+    company: 'VIT Bhopal University',
+    role: 'Hostel Discipline Committee Member',
+    period: 'Jan 2024 - May 2024',
+    description: 'Maintained discipline within the hostel, resolved conflicts between students, and ensured adherence to hostel regulations.',
   }
 ];
 
