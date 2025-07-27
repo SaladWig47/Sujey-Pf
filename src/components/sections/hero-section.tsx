@@ -7,10 +7,10 @@ export function HeroSection() {
     <section id="hero" className="container grid min-h-[calc(100vh-5rem)] items-center gap-8 py-12 md:grid-cols-2 lg:py-24">
       <div className="flex flex-col items-start gap-6">
         <h1 className="font-headline text-4xl font-bold !leading-tight md:text-6xl">
-          Crafting Digital Experiences That Inspire
+          Bridging Technology and Business
         </h1>
         <p className="text-lg text-muted-foreground md:text-xl">
-          Hi, I&apos;m a passionate developer and designer dedicated to building beautiful, functional, and user-centric web applications. Welcome to my creative space.
+          I’m a final-year Computer Science Engineering student with a strong interest in project management, tech strategy, and team coordination.
         </p>
         <div className="flex gap-4">
           <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
