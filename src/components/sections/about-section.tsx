@@ -7,7 +7,7 @@ export function AboutSection() {
       <div className="container grid items-center gap-12 py-16 md:grid-cols-2 md:py-24">
         <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-lg md:min-h-[400px]">
              <Image
-                src="https://placehold.co/600x700.png"
+                src="/pfp.jpg"
                 alt="Portrait of the portfolio owner"
                 fill
                 className="object-cover transition-transform duration-500 hover:scale-105"
