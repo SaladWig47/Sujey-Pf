@@ -16,9 +16,6 @@ export function HeroSection() {
           <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
             <Link href="#projects">View My Work</Link>
           </Button>
-          <Button asChild size="lg" variant="outline">
-            <Link href="#contact">Get In Touch</Link>
-          </Button>
         </div>
       </div>
       <div className="relative hidden h-full min-h-[400px] w-full items-center justify-center md:flex">

@@ -13,8 +13,6 @@ import { ExperienceSection } from '@/components/sections/experience-section';
 import { SkillsSection } from '@/components/sections/skills-section';
 import { CertificationsSection } from '@/components/sections/certifications-section';
 import { LanguagesSection } from '@/components/sections/languages-section';
-import { ContactSection } from '@/components/sections/contact-section';
-import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   const [projects, setProjects] = useState<Project[]>(initialProjects);
@@ -51,7 +49,6 @@ export default function Home() {
           onUpdateProject={updateProject}
           onDeleteProject={deleteProject}
         />
-        <ContactSection />
       </main>
       <Footer />
     </div>

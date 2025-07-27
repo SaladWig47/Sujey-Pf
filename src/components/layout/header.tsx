@@ -5,12 +5,19 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { Logo } from '@/components/icons/logo';
 import { Button } from '@/components/ui/button';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Mail, Phone } from 'lucide-react';
 import {
   Sheet,
   SheetContent,
   SheetTrigger,
 } from "@/components/ui/sheet"
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from '@/components/ui/dialog';
 
 
 const navItems = [
@@ -20,7 +27,6 @@ const navItems = [
   { name: 'Certifications', href: '#certifications' },
   { name: 'Languages', href: '#languages' },
   { name: 'Projects', href: '#projects' },
-  { name: 'Contact', href: '#contact' },
 ];
 
 export function Header() {
@@ -34,6 +40,33 @@ export function Header() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const contactDialog = (
+    <Dialog>
+      <DialogTrigger asChild>
+        <Button variant="ghost">Contact</Button>
+      </DialogTrigger>
+      <DialogContent className="sm:max-w-[425px]">
+        <DialogHeader>
+          <DialogTitle>Contact Information</DialogTitle>
+        </DialogHeader>
+        <div className="space-y-4 py-4">
+          <div className="flex items-center gap-4">
+            <Mail className="h-5 w-5 text-primary" />
+            <a href="mailto:vigramsujey@gmail.com" className="text-sm text-foreground hover:underline">
+              vigramsujey@gmail.com
+            </a>
+          </div>
+          <div className="flex items-center gap-4">
+            <Phone className="h-5 w-5 text-primary" />
+            <a href="tel:+919566955259" className="text-sm text-foreground hover:underline">
+              +91-9566955259
+            </a>
+          </div>
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
 
   return (
     <header
@@ -55,6 +88,7 @@ export function Header() {
               <Link href={item.href}>{item.name}</Link>
             </Button>
           ))}
+          {contactDialog}
         </nav>
         <div className="md:hidden">
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -71,6 +105,30 @@ export function Header() {
                                 <Link href={item.href}>{item.name}</Link>
                             </Button>
                         ))}
+                         <Dialog>
+                            <DialogTrigger asChild>
+                                <Button variant="link" className="text-xl">Contact</Button>
+                            </DialogTrigger>
+                            <DialogContent className="sm:max-w-[425px]">
+                                <DialogHeader>
+                                <DialogTitle>Contact Information</DialogTitle>
+                                </DialogHeader>
+                                <div className="space-y-4 py-4">
+                                <div className="flex items-center gap-4">
+                                    <Mail className="h-5 w-5 text-primary" />
+                                    <a href="mailto:vigramsujey@gmail.com" className="text-sm text-foreground hover:underline">
+                                    vigramsujey@gmail.com
+                                    </a>
+                                </div>
+                                <div className="flex items-center gap-4">
+                                    <Phone className="h-5 w-5 text-primary" />
+                                    <a href="tel:+919566955259" className="text-sm text-foreground hover:underline">
+                                    +91-9566955259
+                                    </a>
+                                </div>
+                                </div>
+                            </DialogContent>
+                        </Dialog>
                     </nav>
                 </div>
             </SheetContent>
