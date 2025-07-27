@@ -33,3 +33,8 @@ export interface Certification {
     credentialUrl?: string;
     skills?: string[];
 }
+
+export interface Language {
+  name: string;
+  proficiency: string;
+}

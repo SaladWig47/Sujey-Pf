@@ -1,4 +1,4 @@
-import type { Project, Experience, Skill, Certification } from '@/lib/types';
+import type { Project, Experience, Skill, Certification, Language } from '@/lib/types';
 import { Code, Database, Palette, Smartphone, GitBranch, Linkedin, Github, Twitter, Layers, Award } from 'lucide-react';
 
 export const initialProjects: Project[] = [
@@ -129,6 +129,11 @@ export const initialCertifications: Certification[] = [
         skills: ['Python'],
     },
 ]
+
+export const languages: Language[] = [
+  { name: 'English', proficiency: 'Professional working proficiency' },
+  { name: 'Tamil', proficiency: 'Native or bilingual proficiency' },
+];
 
 export const socialLinks = [
     { name: 'GitHub', icon: Github, url: 'https://github.com' },

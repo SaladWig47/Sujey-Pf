@@ -18,6 +18,7 @@ const navItems = [
   { name: 'Experience', href: '#experience' },
   { name: 'Skills', href: '#skills' },
   { name: 'Certifications', href: '#certifications' },
+  { name: 'Languages', href: '#languages' },
   { name: 'Projects', href: '#projects' },
 ];
 

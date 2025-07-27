@@ -1,8 +1,8 @@
 "use client";
 
 import React, { useState } from 'react';
-import type { Project, Experience, Skill, Certification } from '@/lib/types';
-import { initialProjects, initialExperience, initialSkills, initialCertifications } from '@/lib/data';
+import type { Project, Experience, Skill, Certification, Language } from '@/lib/types';
+import { initialProjects, initialExperience, initialSkills, initialCertifications, languages } from '@/lib/data';
 
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
@@ -12,6 +12,7 @@ import { ProjectsSection } from '@/components/sections/projects-section';
 import { ExperienceSection } from '@/components/sections/experience-section';
 import { SkillsSection } from '@/components/sections/skills-section';
 import { CertificationsSection } from '@/components/sections/certifications-section';
+import { LanguagesSection } from '@/components/sections/languages-section';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
   const [experience] = useState<Experience[]>(initialExperience);
   const [skills] = useState<Skill[]>(initialSkills);
   const [certifications] = useState<Certification[]>(initialCertifications);
+  const [knownLanguages] = useState<Language[]>(languages);
 
   const addProject = (project: Omit<Project, 'id'>) => {
     setProjects(prev => [{ ...project, id: Date.now().toString() }, ...prev]);
@@ -41,6 +43,7 @@ export default function Home() {
         <ExperienceSection experiences={experience} />
         <SkillsSection skills={skills} />
         <CertificationsSection certifications={certifications} />
+        <LanguagesSection languages={knownLanguages} />
         <ProjectsSection 
           projects={projects}
           onAddProject={addProject}
