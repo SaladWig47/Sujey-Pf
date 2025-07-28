@@ -139,7 +139,7 @@ export const languages: Language[] = [
 ];
 
 export const socialLinks = [
-    { name: 'GitHub', icon: Github, url: 'https://github.com' },
+    { name: 'GitHub', icon: Github, url: 'https://github.com/SaladWig47' },
     { name: 'LinkedIn', icon: Linkedin, url: 'https://www.linkedin.com/in/sujeyvigram/' },
     { name: 'Twitter', icon: Twitter, url: 'https://twitter.com' },
 ];
