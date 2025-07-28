@@ -4,12 +4,12 @@ import { Code, Database, Palette, Smartphone, GitBranch, Linkedin, Github, Twitt
 export const initialProjects: Project[] = [
   {
     id: '1',
-    title: 'Project Alpha',
-    description: 'A web application for managing tasks and collaborating with teams in real-time. Built with modern web technologies.',
+    title: 'Personal Portfolio Website',
+    description: 'The very website you are on right now! A dynamic, interactive portfolio built with Next.js to showcase my skills and projects.',
     imageUrl: 'https://placehold.co/600x400.png',
     projectUrl: '#',
     githubUrl: '#',
-    tags: ['React', 'Node.js', 'Firebase'],
+    tags: ['Next.js', 'React', 'Tailwind CSS', 'TypeScript'],
   },
   {
     id: '2',
