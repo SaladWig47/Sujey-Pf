@@ -1,5 +1,5 @@
 import type { Project, Experience, Skill, Certification, Language } from '@/lib/types';
-import { Code, Database, Palette, Smartphone, GitBranch, Linkedin, Github, Twitter, Layers, Award } from 'lucide-react';
+import { Code, Database, Palette, Smartphone, GitBranch, Linkedin, Github, Twitter, Layers, Award, Briefcase, BarChart2, Sparkles, DollarSign, BrainCircuit } from 'lucide-react';
 
 export const initialProjects: Project[] = [
   {
@@ -60,11 +60,11 @@ export const initialExperience: Experience[] = [
 
 export const initialSkills: Skill[] = [
   { name: 'Frontend', icon: Code },
-  { name: 'Backend', icon: Database },
-  { name: 'UI/UX Design', icon: Palette },
-  { name: 'Mobile Dev', icon: Smartphone },
-  { name: 'Version Control', icon: GitBranch },
-  { name: 'Full-Stack', icon: Layers },
+  { name: 'Project Management', icon: Briefcase },
+  { name: 'Marketing Analytics', icon: BarChart2 },
+  { name: 'AI Prompting', icon: Sparkles },
+  { name: 'Business Analytics', icon: DollarSign },
+  { name: 'AI/ML', icon: BrainCircuit },
 ];
 
 export const initialCertifications: Certification[] = [
