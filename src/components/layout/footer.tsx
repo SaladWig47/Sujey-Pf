@@ -11,7 +11,7 @@ export function Footer() {
           <Link href="/" className="flex items-center gap-2">
             <Logo className="h-8 w-8 text-primary" />
             <span className="font-headline text-2xl font-bold text-primary">
-              Sujey Vigram
+              Sujey Vigram 😊
             </span>
           </Link>
           <div className="flex items-center gap-2">
