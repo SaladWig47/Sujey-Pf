@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
-import { Logo } from '@/components/icons/logo';
 import { Button } from '@/components/ui/button';
 import { Menu, X, Mail, Phone } from 'lucide-react';
 import {
@@ -77,9 +76,9 @@ export function Header() {
     >
       <div className="container flex h-20 items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <Logo className="h-8 w-8 text-primary" />
+          <span className="text-3xl">😊</span>
           <span className="font-headline text-2xl font-bold text-primary">
-            Sujey Vigram 😊
+            Sujey Vigram
           </span>
         </Link>
         <nav className="hidden items-center gap-2 md:flex">
